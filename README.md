@@ -1,6 +1,8 @@
 # Floating Ghost Image - Debug APK
 
-Download the debug APK directly: [app-debug.apk](https://github.com/maikoolfx/floating-ghost-image-apk/releases/download/v1.6-debug-overlay-picker/app-debug.apk).
+Download the latest debug APK (version 1.7): [app-debug.apk](https://github.com/maikoolfx/floating-ghost-image-apk/releases/download/v1.7-multi-image/app-debug.apk).
+
+The v1.7 update lets you select up to 10 gallery images at once. The previous [v1.6 debug APK](https://github.com/maikoolfx/floating-ghost-image-apk/releases/download/v1.6-debug-overlay-picker/app-debug.apk) remains available as a backup.
 
 This APK is debug-signed for testing and is not a Play Store or production release build. Android may ask you to allow installing apps from your browser.
 
