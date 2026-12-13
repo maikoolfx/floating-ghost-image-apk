@@ -20,4 +20,8 @@ This APK is debug-signed for testing and is not a Play Store or production relea
    adb install -r app\build\outputs\apk\debug\app-debug.apk
    ```
 
-Run ` .\gradlew.bat :app:testDebugUnitTest :app:assembleDebug` to run unit tests and build.
+Run unit tests and build with:
+
+```powershell
+.\gradlew.bat :app:testDebugUnitTest :app:assembleDebug
+```
